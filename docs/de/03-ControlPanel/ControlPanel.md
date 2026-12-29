@@ -1,6 +1,6 @@
 # Downloads & Changelogs – kraftwerk-zone.com
 
-## 29.12.2026 ControlPanel 2026.2
+## 29.12.2026 ControlPanel 2026.4
 **Download:** [ControlPanel 2026.4](https://xeasnvwjvovhvvnjptie.supabase.co/storage/v1/object/public/updates/controlpanel/ControlPanel_jre_202640.exe)
 **Größe:** 152 MB
 
