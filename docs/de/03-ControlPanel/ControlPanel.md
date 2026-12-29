@@ -1,5 +1,16 @@
 # Downloads & Changelogs – kraftwerk-zone.com
 
+## 29.12.2026 ControlPanel 2026.2
+**Download:** [ControlPanel 2026.4](https://xeasnvwjvovhvvnjptie.supabase.co/storage/v1/object/public/updates/controlpanel/ControlPanel_jre_202640.exe)
+**Größe:** 152 MB
+
+### Änderungen
+- Updateprobleme behoben
+- Neue Geräte hinzugefügt: Volvo XL Rückleuchten, Seitenteile für Scania und Volvo, Scania Warnbalken
+- USB Interface wird wieder unterstützt
+
+---
+
 ## 09.06.2026 ControlPanel 2026.2
 **Download:** [ControlPanel 2026.2](https://xeasnvwjvovhvvnjptie.supabase.co/storage/v1/object/public/updates/controlpanel/ControlPanel_jre_202620.exe)
 **Größe:** 151 MB
